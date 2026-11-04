@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07152b">
+  <meta name="description" content="Explore Janet Shin's Openwater research poster: can real-time EEG guide Open-LIFU sonication? An open-source, two-subject feasibility demonstration.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Can brain activity tell Open-LIFU when to act? | Janet Shin at SfN">
+  <meta property="og:description" content="Explore an EEG-guided, closed-loop focused-ultrasound research demonstration and its interactive poster.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/OpenwaterHealth/openlifu-closed-loop-eeg/fix/htmlpreview-poster-navigation/poster/images/page1_img3.png">
+  <title>Janet Shin · Closed-loop EEG + Open-LIFU · SfN</title>
+  <style>
+    :root { color-scheme:dark; --bg:#07152b; --panel:#102545; --line:#355172; --blue:#76bbff; --text:#f5f9ff; --soft:#c8d8ec; }
+    * { box-sizing:border-box; } html { scroll-behavior:smooth; } body { margin:0; background:radial-gradient(ellipse at 85% 2%,#174675 0,transparent 48%),var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.55; }
+    a { color:inherit; } a:focus-visible { outline:3px solid var(--blue); outline-offset:4px; } .wrap { max-width:1160px; margin:auto; padding:0 26px; }
+    nav { display:flex; justify-content:space-between; gap:20px; align-items:center; padding:24px 0; border-bottom:1px solid var(--line); }
+    .brand { font-size:1.2rem; font-weight:800; letter-spacing:-.04em; } .brand span { color:var(--blue); } .navlink { color:var(--soft); text-decoration:none; font-size:.93rem; }
+    main { padding:64px 0 70px; } .eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:.14em; font-size:.8rem; font-weight:800; }
+    h1 { font-size:clamp(2.45rem,6.4vw,5.55rem); line-height:1.04; letter-spacing:-.055em; max-width:900px; margin:18px 0 24px; }
+    h1 em { color:var(--blue); font-style:normal; } .lede { color:var(--soft); font-size:clamp(1.05rem,2.1vw,1.37rem); max-width:740px; }
+    .buttons { display:flex; gap:13px; flex-wrap:wrap; margin:32px 0 26px; }
+    .btn { border:1px solid var(--blue); border-radius:999px; display:inline-flex; min-height:48px; align-items:center; padding:12px 23px; font-weight:750; text-decoration:none; transition:transform .2s,background .2s; }
+    .btn:hover { transform:translateY(-2px); } .primary { background:var(--blue); color:#07152b; } .secondary { color:var(--text); }
+    .attribution { color:var(--soft); font-size:.95rem; } .attribution strong { color:var(--text); }
+    .hero-grid { display:grid; grid-template-columns:1.06fr .94fr; align-items:center; gap:44px; }
+    .visual { background:linear-gradient(140deg,#133d68,#081b33); border:1px solid var(--line); border-radius:24px; padding:16px; box-shadow:0 30px 75px #0005; }
+    .visual img { display:block; width:100%; object-fit:contain; max-height:410px; border-radius:12px; background:#fff; }
+    .visual figcaption { color:var(--soft); padding:12px 4px 0; font-size:.82rem; }
+    .section { border-top:1px solid var(--line); margin-top:65px; padding-top:40px; } h2 { font-size:clamp(1.55rem,3.4vw,2.55rem); letter-spacing:-.035em; margin:0 0 24px; }
+    .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; } .step { border:1px solid var(--line); background:#102545bb; border-radius:17px; padding:20px; }
+    .num { color:var(--blue); font-size:.85rem; font-weight:800; } .step h3 { margin:10px 0 7px; font-size:1.07rem; } .step p { color:var(--soft); font-size:.91rem; margin:0; }
+    .callout { border-radius:22px; border:1px solid var(--line); background:linear-gradient(125deg,#12345c,#0b1c35); padding:30px; display:flex; align-items:center; justify-content:space-between; gap:25px; flex-wrap:wrap; }
+    .callout p { color:var(--soft); margin:5px 0 0; max-width:610px; } .callout h2 { margin:0; }
+    .fine { color:#bdcde1; font-size:.82rem; max-width:900px; margin:30px 0 0; }
+    footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--soft); font-size:.85rem; }
+    @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.visual{max-width:660px}.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:510px){main{padding-top:42px}.steps{grid-template-columns:1fr}.wrap{padding:0 18px}.callout{padding:22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav aria-label="Main navigation"><div class="brand">open<span>water</span> <span aria-hidden="true">/</span> research</div><a class="navlink" href="https://www.openwater.health/openlifu">Explore Open-LIFU</a></nav>
+    <main>
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">SfN · Research poster spotlight</div>
+          <h1>Can brain activity tell <em>Open-LIFU</em> when to act?</h1>
+          <p class="lede">Janet Shin explores a closed-loop research system that reads EEG in real time and uses an explicit trigger gate to control low-intensity focused ultrasound sonication.</p>
+          <div class="buttons">
+            <a class="btn primary" href="./lifu_poster.html">Explore the interactive poster ↗</a>
+            <a class="btn secondary" href="https://github.com/OpenwaterHealth/openlifu-closed-loop-eeg">View the open-source project ↗</a>
+          </div>
+          <p class="attribution"><strong>Janet Shin</strong> · University of California, Berkeley · In collaboration with Openwater</p>
+        </div>
+        <figure class="visual">
+          <img src="./images/page1_img3.png" alt="Research graphic from the EEG-guided Open-LIFU project" loading="eager">
+          <figcaption>Research illustration from the repository's existing poster assets.</figcaption>
+        </figure>
+      </div>
+      <section class="section" aria-labelledby="loop-title">
+        <div class="eyebrow">How the research loop works</div>
+        <h2 id="loop-title">From a changing signal to a bounded sonication decision.</h2>
+        <div class="steps">
+          <article class="step"><span class="num">01 / Measure</span><h3>Acquire EEG</h3><p>Stream ongoing brain signals during a 2-back working-memory task.</p></article>
+          <article class="step"><span class="num">02 / Interpret</span><h3>Track theta activity</h3><p>Compare theta-band power with an individualized resting baseline.</p></article>
+          <article class="step"><span class="num">03 / Gate</span><h3>Check six conditions</h3><p>Require signal, artifact, task-state, cooldown, and session-limit checks before permitting sonication.</p></article>
+          <article class="step"><span class="num">04 / Record</span><h3>Log each decision</h3><p>Timestamp decisions and events for subsequent feasibility and latency analysis.</p></article>
+        </div>
+      </section>
+      <section class="section">
+        <div class="callout">
+          <div><div class="eyebrow">Explore the work</div><h2>What does a closed-loop feasibility demonstration look like?</h2><p>The interactive poster includes the research setup, process, visuals, and technical findings. The code and documentation are available to explore and contribute to.</p></div>
+          <a class="btn primary" href="./lifu_poster.html">Open the full poster ↗</a>
+        </div>
+        <p class="fine"><strong>Research-use disclaimer:</strong> This is a two-subject feasibility demonstration, not evidence of clinical efficacy. Open-LIFU and this software are for research use only; they are not FDA cleared or approved for clinical use. No raw participant EEG is published in the repository.</p>
+      </section>
+    </main>
+    <footer>© Openwater · Research spotlight · <a href="https://github.com/OpenwaterHealth/openlifu-closed-loop-eeg/blob/fix/htmlpreview-poster-navigation/CITATION.cff">Citation and attribution</a></footer>
+  </div>
+</body>
+</html>
